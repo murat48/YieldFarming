@@ -8,6 +8,19 @@
 [![Clarinet](https://img.shields.io/badge/Testing-Clarinet-green)](https://github.com/hirosystems/clarinet)
 
 A production-ready, enterprise-grade decentralized yield farming platform built on the Stacks blockchain, enabling users to stake sBTC (synthetic Bitcoin) tokens and earn rewards through sophisticated risk-adjusted liquidity pools. The platform combines the security of Bitcoin with the programmability of smart contracts to create a trustless, transparent, and efficient yield generation ecosystem.
+# Contracts
+
+### rewards-distributor
+https://explorer.hiro.so/txid/0xb8c1624f36c6b1437c8e19dea18030e1cb12251a24d3aafb74ed359f4cc794c6?chain=testnet
+
+### sbtc-token
+https://explorer.hiro.so/txid/0xaeca10b8fa6ccb3d7bf7b4300aca0957158281408e48e93f37c03744fcd740ac?chain=testnet
+
+### staking-pool
+https://explorer.hiro.so/txid/0xd0753efaa3311af6ce06b5e1d76cbf6b2222ce1382cc63eb2a2cc5315ff3bf1f?chain=testnet
+
+### vault-compounder
+https://explorer.hiro.so/txid/0x8bbc4c1945e3e70d38af2adc4abebf18e6992e023506c9b87136a3b2898c28d7?chain=testnet
 
 ## 📋 Table of Contents
 
