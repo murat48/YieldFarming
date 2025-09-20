@@ -1,0 +1,49 @@
+{
+  "name": "sbtc-yield-farming",
+  "version": "1.0.0",
+  "description": "A production-ready decentralized yield farming platform built on the Stacks blockchain",
+  "main": "index.js",
+  "scripts": {
+    "test": "clarinet test",
+    "test:verbose": "clarinet test --verbose",
+    "deploy:testnet": "./scripts/deploy-testnet.sh",
+    "deploy:mainnet": "./scripts/deploy-mainnet.sh",
+    "setup:pools": "./scripts/setup-pools.sh testnet",
+    "setup:pools:mainnet": "./scripts/setup-pools.sh mainnet",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "start:frontend": "cd frontend && npm run start",
+    "lint:frontend": "cd frontend && npm run lint",
+    "install:frontend": "cd frontend && npm install"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-repo/sbtc-yield-farming.git"
+  },
+  "keywords": [
+    "stacks",
+    "bitcoin",
+    "sbtc",
+    "yield-farming",
+    "defi",
+    "clarity",
+    "smart-contracts"
+  ],
+  "author": "Murat Keskin",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/your-repo/sbtc-yield-farming/issues"
+  },
+  "homepage": "https://github.com/your-repo/sbtc-yield-farming#readme",
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@stacks/network": "^7.2.0",
+    "@stacks/transactions": "^7.2.0",
+    "node-fetch": "^3.3.2"
+  }
+}
